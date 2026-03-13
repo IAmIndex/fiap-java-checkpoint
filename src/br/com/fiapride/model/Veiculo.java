@@ -30,6 +30,11 @@ public class Veiculo {
 	}
 	
 	public void abastecerCombustivel(double litros) {
+		if (litros < 0) {
+			System.out.println("Valor informado inválido!");
+			return;
+		}
+		
 		if (this.qtdCombustivel + litros > this.capacidadeTanque) {
 			System.out.println("O tanque já está cheio!");
 			return;
@@ -39,6 +44,11 @@ public class Veiculo {
 	}
 	
 	public void consumirCombustivel(double litros) {
+		if (litros < 0) {
+			System.out.println("Valor informado inválido!");
+			return;
+		}
+		
 		if (this.qtdCombustivel < litros) {			
 			System.out.println("Combustível no tanque insuficiente!");
 			return;
